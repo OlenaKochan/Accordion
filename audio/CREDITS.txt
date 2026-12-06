@@ -1,0 +1,11 @@
+Звуки акордеона / Accordion sounds
+==================================
+Файли A_*.wav та T_*.wav створено з семплів SoundFont FluidR3_GM (автор Frank Wen),
+відрендерених по нотах у проєкті gleitz/midi-js-soundfonts:
+  https://github.com/gleitz/midi-js-soundfonts
+  інструменти "accordion" (A) та "tango_accordion" (T)
+Ліцензія: Creative Commons Attribution 3.0 (https://creativecommons.org/licenses/by/3.0/)
+(сам FluidR3_GM поширюється також за ліцензією MIT).
+
+Зміни: кожна друга нота, переведення в моно 32 кГц, вирівнювання гучності,
+безшовні петлі для тривалого звучання (tools/build_samples.py).

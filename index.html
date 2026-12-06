@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <title>Акордеон</title>
+  <meta name="description" content="Віртуальний піано-акордеон: права клавіатура, 120 басів Страделла, 11 регістрів. Працює офлайн.">
+  <meta name="theme-color" content="#1b1b1b">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Акордеон">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <main id="stage">
+      <!-- Єдиний каркас акордеона: баси | регулятор | клавіатура -->
+      <section class="panel" id="bassPanel"><div class="track"></div></section>
+      <div id="divider" class="divider" aria-label="Співвідношення частин"><span class="grip"></span></div>
+      <section class="panel" id="kbPanel"><div class="track"></div></section>
+    </main>
+
+    <!-- Кнопка з галочкою та меню з трьох пунктів -->
+    <button id="btnMenu" class="chevron" aria-label="Меню">
+      <svg viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg>
+    </button>
+    <nav id="menu" class="menu hidden">
+      <button data-act="settings">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg>
+        <span>Налаштування</span>
+      </button>
+      <button data-act="layout">
+        <svg viewBox="0 0 24 24"><path d="M12 2v20M2 12h20M12 2l-3 3M12 2l3 3M12 22l-3-3M12 22l3-3M2 12l3-3M2 12l3 3M22 12l-3-3M22 12l-3 3"/></svg>
+        <span>Розташування</span>
+      </button>
+      <button data-act="registers">
+        <svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        <span>Регістри</span>
+      </button>
+    </nav>
+
+  </div>
+  </div>
+
+  <div id="modal" class="modal hidden">
+    <div class="dialog">
+      <div class="dlg-head">
+        <span class="dlg-title"></span>
+        <button class="dlg-close" aria-label="Закрити">
+          <svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg>
+        </button>
+      </div>
+      <div class="dlg-body"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <div id="start" class="start">
+    <img src="icons/icon-192.png" alt="" class="start-logo">
+    <h1>Акордеон</h1>
+    <button id="startBtn" class="start-btn">Почати грати</button>
+    <div class="progress"><div id="progressBar"></div></div>
+    <p class="start-hint" id="startHint">Торкніться кнопки, щоб увімкнути звук (вимога iOS).</p>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

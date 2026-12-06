@@ -1,0 +1,612 @@
+{
+ "sampleRate": 32000,
+ "source": "FluidR3_GM via gleitz/midi-js-soundfonts (CC BY 3.0)",
+ "reeds": {
+  "A": [
+   {
+    "midi": 24,
+    "file": "A_024.wav",
+    "freq": 32.8547,
+    "loopStart": 0.3,
+    "loopEnd": 1.130031
+   },
+   {
+    "midi": 26,
+    "file": "A_026.wav",
+    "freq": 36.8781,
+    "loopStart": 0.3,
+    "loopEnd": 1.174781
+   },
+   {
+    "midi": 28,
+    "file": "A_028.wav",
+    "freq": 41.3943,
+    "loopStart": 0.3,
+    "loopEnd": 1.752
+   },
+   {
+    "midi": 30,
+    "file": "A_030.wav",
+    "freq": 46.4635,
+    "loopStart": 0.3,
+    "loopEnd": 1.550406
+   },
+   {
+    "midi": 32,
+    "file": "A_032.wav",
+    "freq": 52.1535,
+    "loopStart": 0.3,
+    "loopEnd": 1.375531
+   },
+   {
+    "midi": 34,
+    "file": "A_034.wav",
+    "freq": 58.5404,
+    "loopStart": 0.3,
+    "loopEnd": 1.223875
+   },
+   {
+    "midi": 36,
+    "file": "A_036.wav",
+    "freq": 65.7093,
+    "loopStart": 0.3,
+    "loopEnd": 1.87625
+   },
+   {
+    "midi": 38,
+    "file": "A_038.wav",
+    "freq": 73.7562,
+    "loopStart": 0.3,
+    "loopEnd": 1.704094
+   },
+   {
+    "midi": 40,
+    "file": "A_040.wav",
+    "freq": 82.7886,
+    "loopStart": 0.3,
+    "loopEnd": 0.75925
+   },
+   {
+    "midi": 42,
+    "file": "A_042.wav",
+    "freq": 92.927,
+    "loopStart": 0.3,
+    "loopEnd": 1.392437
+   },
+   {
+    "midi": 44,
+    "file": "A_044.wav",
+    "freq": 104.3071,
+    "loopStart": 0.3,
+    "loopEnd": 1.2445
+   },
+   {
+    "midi": 46,
+    "file": "A_046.wav",
+    "freq": 117.0807,
+    "loopStart": 0.3,
+    "loopEnd": 1.872812
+   },
+   {
+    "midi": 48,
+    "file": "A_048.wav",
+    "freq": 131.4187,
+    "loopStart": 0.3,
+    "loopEnd": 1.157344
+   },
+   {
+    "midi": 50,
+    "file": "A_050.wav",
+    "freq": 147.5125,
+    "loopStart": 0.3,
+    "loopEnd": 1.057031
+   },
+   {
+    "midi": 52,
+    "file": "A_052.wav",
+    "freq": 165.5771,
+    "loopStart": 0.3,
+    "loopEnd": 0.712625
+   },
+   {
+    "midi": 54,
+    "file": "A_054.wav",
+    "freq": 185.8541,
+    "loopStart": 0.3,
+    "loopEnd": 0.656813
+   },
+   {
+    "midi": 56,
+    "file": "A_056.wav",
+    "freq": 208.6141,
+    "loopStart": 0.3,
+    "loopEnd": 1.742594
+   },
+   {
+    "midi": 58,
+    "file": "A_058.wav",
+    "freq": 234.1614,
+    "loopStart": 0.3,
+    "loopEnd": 1.899
+   },
+   {
+    "midi": 60,
+    "file": "A_060.wav",
+    "freq": 262.8373,
+    "loopStart": 0.3,
+    "loopEnd": 1.732156
+   },
+   {
+    "midi": 62,
+    "file": "A_062.wav",
+    "freq": 295.0249,
+    "loopStart": 0.3,
+    "loopEnd": 0.661312
+   },
+   {
+    "midi": 64,
+    "file": "A_064.wav",
+    "freq": 331.1543,
+    "loopStart": 0.3,
+    "loopEnd": 1.383594
+   },
+   {
+    "midi": 66,
+    "file": "A_066.wav",
+    "freq": 371.7081,
+    "loopStart": 0.3,
+    "loopEnd": 0.95975
+   },
+   {
+    "midi": 68,
+    "file": "A_068.wav",
+    "freq": 417.2283,
+    "loopStart": 0.3,
+    "loopEnd": 0.772625
+   },
+   {
+    "midi": 70,
+    "file": "A_070.wav",
+    "freq": 468.3229,
+    "loopStart": 0.3,
+    "loopEnd": 0.929469
+   },
+   {
+    "midi": 72,
+    "file": "A_072.wav",
+    "freq": 525.6747,
+    "loopStart": 0.3,
+    "loopEnd": 0.853156
+   },
+   {
+    "midi": 74,
+    "file": "A_074.wav",
+    "freq": 590.0499,
+    "loopStart": 0.3,
+    "loopEnd": 0.797906
+   },
+   {
+    "midi": 76,
+    "file": "A_076.wav",
+    "freq": 662.3086,
+    "loopStart": 0.3,
+    "loopEnd": 1.77525
+   },
+   {
+    "midi": 78,
+    "file": "A_078.wav",
+    "freq": 743.4162,
+    "loopStart": 0.3,
+    "loopEnd": 1.899531
+   },
+   {
+    "midi": 80,
+    "file": "A_080.wav",
+    "freq": 834.4565,
+    "loopStart": 0.3,
+    "loopEnd": 1.69025
+   },
+   {
+    "midi": 82,
+    "file": "A_082.wav",
+    "freq": 936.6458,
+    "loopStart": 0.3,
+    "loopEnd": 1.5375
+   },
+   {
+    "midi": 84,
+    "file": "A_084.wav",
+    "freq": 1051.3493,
+    "loopStart": 0.3,
+    "loopEnd": 1.403437
+   },
+   {
+    "midi": 86,
+    "file": "A_086.wav",
+    "freq": 1180.0997,
+    "loopStart": 0.3,
+    "loopEnd": 1.522375
+   },
+   {
+    "midi": 88,
+    "file": "A_088.wav",
+    "freq": 1324.6171,
+    "loopStart": 0.3,
+    "loopEnd": 1.38825
+   },
+   {
+    "midi": 90,
+    "file": "A_090.wav",
+    "freq": 1486.8325,
+    "loopStart": 0.3,
+    "loopEnd": 1.268844
+   },
+   {
+    "midi": 92,
+    "file": "A_092.wav",
+    "freq": 1668.913,
+    "loopStart": 0.3,
+    "loopEnd": 1.16375
+   },
+   {
+    "midi": 94,
+    "file": "A_094.wav",
+    "freq": 1873.2915,
+    "loopStart": 0.3,
+    "loopEnd": 1.840094
+   },
+   {
+    "midi": 96,
+    "file": "A_096.wav",
+    "freq": 2102.6986,
+    "loopStart": 0.3,
+    "loopEnd": 0.986031
+   },
+   {
+    "midi": 98,
+    "file": "A_098.wav",
+    "freq": 2360.1994,
+    "loopStart": 0.3,
+    "loopEnd": 0.911188
+   },
+   {
+    "midi": 100,
+    "file": "A_100.wav",
+    "freq": 2649.2343,
+    "loopStart": 0.3,
+    "loopEnd": 0.84375
+   },
+   {
+    "midi": 102,
+    "file": "A_102.wav",
+    "freq": 2973.6649,
+    "loopStart": 0.3,
+    "loopEnd": 1.269187
+   },
+   {
+    "midi": 104,
+    "file": "A_104.wav",
+    "freq": 3337.826,
+    "loopStart": 0.3,
+    "loopEnd": 0.731875
+   },
+   {
+    "midi": 106,
+    "file": "A_106.wav",
+    "freq": 3746.583,
+    "loopStart": 0.3,
+    "loopEnd": 1.454
+   },
+   {
+    "midi": 108,
+    "file": "A_108.wav",
+    "freq": 4205.3973,
+    "loopStart": 0.3,
+    "loopEnd": 1.328812
+   }
+  ],
+  "T": [
+   {
+    "midi": 24,
+    "file": "T_024.wav",
+    "freq": 32.7032,
+    "loopStart": 0.3,
+    "loopEnd": 1.038938
+   },
+   {
+    "midi": 26,
+    "file": "T_026.wav",
+    "freq": 36.7081,
+    "loopStart": 0.3,
+    "loopEnd": 0.930719
+   },
+   {
+    "midi": 28,
+    "file": "T_028.wav",
+    "freq": 41.2034,
+    "loopStart": 0.3,
+    "loopEnd": 0.861563
+   },
+   {
+    "midi": 30,
+    "file": "T_030.wav",
+    "freq": 46.2493,
+    "loopStart": 0.3,
+    "loopEnd": 0.800031
+   },
+   {
+    "midi": 32,
+    "file": "T_032.wav",
+    "freq": 51.9131,
+    "loopStart": 0.3,
+    "loopEnd": 0.9955
+   },
+   {
+    "midi": 34,
+    "file": "T_034.wav",
+    "freq": 58.2705,
+    "loopStart": 0.3,
+    "loopEnd": 1.897875
+   },
+   {
+    "midi": 36,
+    "file": "T_036.wav",
+    "freq": 65.4064,
+    "loopStart": 0.3,
+    "loopEnd": 1.891156
+   },
+   {
+    "midi": 38,
+    "file": "T_038.wav",
+    "freq": 73.4162,
+    "loopStart": 0.3,
+    "loopEnd": 1.758031
+   },
+   {
+    "midi": 40,
+    "file": "T_040.wav",
+    "freq": 82.4069,
+    "loopStart": 0.3,
+    "loopEnd": 1.562312
+   },
+   {
+    "midi": 42,
+    "file": "T_042.wav",
+    "freq": 92.4986,
+    "loopStart": 0.3,
+    "loopEnd": 1.424438
+   },
+   {
+    "midi": 44,
+    "file": "T_044.wav",
+    "freq": 103.8262,
+    "loopStart": 0.3,
+    "loopEnd": 1.070563
+   },
+   {
+    "midi": 46,
+    "file": "T_046.wav",
+    "freq": 116.5409,
+    "loopStart": 0.3,
+    "loopEnd": 0.986375
+   },
+   {
+    "midi": 48,
+    "file": "T_048.wav",
+    "freq": 130.8128,
+    "loopStart": 0.3,
+    "loopEnd": 0.903813
+   },
+   {
+    "midi": 50,
+    "file": "T_050.wav",
+    "freq": 146.8324,
+    "loopStart": 0.3,
+    "loopEnd": 0.831094
+   },
+   {
+    "midi": 52,
+    "file": "T_052.wav",
+    "freq": 164.8138,
+    "loopStart": 0.3,
+    "loopEnd": 0.724625
+   },
+   {
+    "midi": 54,
+    "file": "T_054.wav",
+    "freq": 184.9972,
+    "loopStart": 0.3,
+    "loopEnd": 0.6675
+   },
+   {
+    "midi": 56,
+    "file": "T_056.wav",
+    "freq": 207.6523,
+    "loopStart": 0.3,
+    "loopEnd": 0.651438
+   },
+   {
+    "midi": 58,
+    "file": "T_058.wav",
+    "freq": 233.0819,
+    "loopStart": 0.3,
+    "loopEnd": 1.037719
+   },
+   {
+    "midi": 60,
+    "file": "T_060.wav",
+    "freq": 261.6256,
+    "loopStart": 0.3,
+    "loopEnd": 1.893281
+   },
+   {
+    "midi": 62,
+    "file": "T_062.wav",
+    "freq": 293.6648,
+    "loopStart": 0.3,
+    "loopEnd": 1.783156
+   },
+   {
+    "midi": 64,
+    "file": "T_064.wav",
+    "freq": 329.6276,
+    "loopStart": 0.3,
+    "loopEnd": 1.618313
+   },
+   {
+    "midi": 66,
+    "file": "T_066.wav",
+    "freq": 369.9944,
+    "loopStart": 0.3,
+    "loopEnd": 1.082313
+   },
+   {
+    "midi": 68,
+    "file": "T_068.wav",
+    "freq": 415.3047,
+    "loopStart": 0.3,
+    "loopEnd": 1.086062
+   },
+   {
+    "midi": 70,
+    "file": "T_070.wav",
+    "freq": 466.1638,
+    "loopStart": 0.3,
+    "loopEnd": 0.808688
+   },
+   {
+    "midi": 72,
+    "file": "T_072.wav",
+    "freq": 523.2511,
+    "loopStart": 0.3,
+    "loopEnd": 0.711125
+   },
+   {
+    "midi": 74,
+    "file": "T_074.wav",
+    "freq": 587.3295,
+    "loopStart": 0.3,
+    "loopEnd": 0.669562
+   },
+   {
+    "midi": 76,
+    "file": "T_076.wav",
+    "freq": 659.2551,
+    "loopStart": 0.3,
+    "loopEnd": 0.797687
+   },
+   {
+    "midi": 78,
+    "file": "T_078.wav",
+    "freq": 739.9888,
+    "loopStart": 0.3,
+    "loopEnd": 1.221625
+   },
+   {
+    "midi": 80,
+    "file": "T_080.wav",
+    "freq": 830.6094,
+    "loopStart": 0.3,
+    "loopEnd": 0.806844
+   },
+   {
+    "midi": 82,
+    "file": "T_082.wav",
+    "freq": 932.3275,
+    "loopStart": 0.3,
+    "loopEnd": 1.078281
+   },
+   {
+    "midi": 84,
+    "file": "T_084.wav",
+    "freq": 1046.5023,
+    "loopStart": 0.3,
+    "loopEnd": 0.994313
+   },
+   {
+    "midi": 86,
+    "file": "T_086.wav",
+    "freq": 1174.6591,
+    "loopStart": 0.3,
+    "loopEnd": 1.044594
+   },
+   {
+    "midi": 88,
+    "file": "T_088.wav",
+    "freq": 1318.5102,
+    "loopStart": 0.3,
+    "loopEnd": 0.843562
+   },
+   {
+    "midi": 90,
+    "file": "T_090.wav",
+    "freq": 1479.9777,
+    "loopStart": 0.3,
+    "loopEnd": 0.785594
+   },
+   {
+    "midi": 92,
+    "file": "T_092.wav",
+    "freq": 1661.2188,
+    "loopStart": 0.3,
+    "loopEnd": 0.906531
+   },
+   {
+    "midi": 94,
+    "file": "T_094.wav",
+    "freq": 1864.655,
+    "loopStart": 0.3,
+    "loopEnd": 0.838219
+   },
+   {
+    "midi": 96,
+    "file": "T_096.wav",
+    "freq": 2093.0045,
+    "loopStart": 0.3,
+    "loopEnd": 1.87875
+   },
+   {
+    "midi": 98,
+    "file": "T_098.wav",
+    "freq": 2349.3181,
+    "loopStart": 0.3,
+    "loopEnd": 0.911188
+   },
+   {
+    "midi": 100,
+    "file": "T_100.wav",
+    "freq": 2637.0205,
+    "loopStart": 0.3,
+    "loopEnd": 0.84375
+   },
+   {
+    "midi": 102,
+    "file": "T_102.wav",
+    "freq": 2959.9554,
+    "loopStart": 0.3,
+    "loopEnd": 1.269187
+   },
+   {
+    "midi": 104,
+    "file": "T_104.wav",
+    "freq": 3322.4376,
+    "loopStart": 0.3,
+    "loopEnd": 0.731875
+   },
+   {
+    "midi": 106,
+    "file": "T_106.wav",
+    "freq": 3729.3101,
+    "loopStart": 0.3,
+    "loopEnd": 1.454
+   },
+   {
+    "midi": 108,
+    "file": "T_108.wav",
+    "freq": 4186.009,
+    "loopStart": 0.3,
+    "loopEnd": 1.670875
+   }
+  ]
+ }
+}
